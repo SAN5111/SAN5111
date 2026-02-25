@@ -52,11 +52,6 @@ Passionate about building scalable applications with AI/ML integration, cloud in
 - Utilized API-based models to streamline content generation without local deployment, reducing system overhead
 - Contributed to building scalable, AI-assisted learning tools that enhance classroom interactivity
 
-### 💻 Software Engineer Intern @ CDOT
-- Developed event management web application using Flask-based REST APIs with full CRUD operations
-- Designed and tested RESTful endpoints using Postman framework for API validation
-- Performed API-level QA testing, ensuring data consistency and reliability of backend services
-
 ---
 
 ## 🚀 Featured Projects
